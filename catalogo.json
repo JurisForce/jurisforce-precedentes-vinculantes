@@ -1,0 +1,49 @@
+{
+  "gerado_em": "2026-12-11",
+  "total_precedentes_com_conteudo": 11694,
+  "registros_metadado_apenas_excluidos": 5079,
+  "tribunais": 63,
+  "por_tipo": {
+    "sumulas": 3152,
+    "incidentes-de-resolucao-de-demandas-repetitivas": 1711,
+    "temas-de-repercussao-geral": 1503,
+    "temas-de-recursos-repetitivos": 1493,
+    "controversias": 830,
+    "orientacoes-jurisprudenciais": 753,
+    "notas-tecnicas": 730,
+    "pedidos-de-uniformizacao": 428,
+    "incidentes-de-assuncao-de-competencia": 411,
+    "incidentes-de-recursos-repetitivos": 317,
+    "acoes-de-controle-concentrado": 170,
+    "precedentes-normativos": 120,
+    "sumulas-vinculantes": 65,
+    "suspensoes-em-irdr": 11
+  },
+  "arquivos": [
+    {
+      "arquivo": "dados/demais-precedentes-e-sumulas-locais.jsonl.gz",
+      "registros": 2622,
+      "bytes": 694458
+    },
+    {
+      "arquivo": "dados/irdr-iac-puil.jsonl.gz",
+      "registros": 2550,
+      "bytes": 651487
+    },
+    {
+      "arquivo": "dados/ojs-e-precedentes-normativos.jsonl.gz",
+      "registros": 873,
+      "bytes": 145528
+    },
+    {
+      "arquivo": "dados/sumulas-tribunais-superiores.jsonl.gz",
+      "registros": 2336,
+      "bytes": 266953
+    },
+    {
+      "arquivo": "dados/temas-vinculantes-superiores.jsonl.gz",
+      "registros": 3313,
+      "bytes": 654595
+    }
+  ]
+}
