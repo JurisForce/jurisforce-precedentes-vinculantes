@@ -10,7 +10,7 @@
 <h1 align="center">JurisForce Precedentes Vinculantes</h1>
 
 <p align="center">
-  <b>11.694 súmulas, súmulas vinculantes, temas de repercussão geral, recursos repetitivos, IRDRs, IACs e OJs de 63 tribunais — 100% com tese ou questão jurídica, zero cascas vazias.</b>
+  <b>17.268 súmulas, súmulas vinculantes, temas de repercussão geral, recursos repetitivos, IRDRs, IACs e OJs de 68 tribunais — 100% com tese ou questão jurídica, zero cascas vazias.</b>
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
 ## Diferencial de Curadoria
 
 Recorte curado do [Acervo Jurídico Brasileiro](https://github.com/JurisForce/acervo-juridico-brasileiro) pronto para pesquisa imediata e RAG jurídico:
-- **Zero cascas vazias:** 5.079 registros `metadado_apenas` sem tese nem questão foram removidos deste recorte.
+- **Zero cascas vazias:** 57 registros `metadado_apenas` sem tese nem questão foram removidos deste recorte.
 - **Status auditado:** `cancelado` normalizado contra `situacao`; `conteudo_status` explícito (`tese` vs `questao_apenas`).
 - **Segmentação corrigida:** TJMG, TJMA, TJMS e TJMT corretamente classificados na Justiça Estadual; URLs oficiais preservadas em cada registro.
 
@@ -29,9 +29,11 @@ Recorte curado do [Acervo Jurídico Brasileiro](https://github.com/JurisForce/ac
 
 | Arquivo | Registros | Tamanho |
 |---|---:|---:|
-| `dados/demais-precedentes-e-sumulas-locais.jsonl.gz` | 2.622 | 678.2 KB |
+| `dados/controle-concentrado-stf.jsonl.gz` | 5.192 | 2840.2 KB |
+| `dados/demais-precedentes-e-sumulas-locais.jsonl.gz` | 2.452 | 653.0 KB |
 | `dados/irdr-iac-puil.jsonl.gz` | 2.550 | 636.2 KB |
 | `dados/ojs-e-precedentes-normativos.jsonl.gz` | 873 | 142.1 KB |
+| `dados/sumulas-orgaos-administrativos-e-contas.jsonl.gz` | 552 | 111.6 KB |
 | `dados/sumulas-tribunais-superiores.jsonl.gz` | 2.336 | 260.7 KB |
 | `dados/temas-vinculantes-superiores.jsonl.gz` | 3.313 | 639.3 KB |
 
